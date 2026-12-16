@@ -67,7 +67,7 @@
     "globals": "^15.15.0",
     "jest": "^30.0.0-alpha.5",
     "prettier": "^3.10.1",
-    "rimraf": "^6.1.4",
+    "rimraf": "^6.1.5",
     "typedoc": "^0.28.20",
     "typescript": "^5.9.3"
   },
